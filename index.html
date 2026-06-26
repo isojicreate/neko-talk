@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ネコトーク | ネコの気持ちをAIで見える化</title>
+    <meta
+      name="description"
+      content="ネコトークは、猫の鳴き声を録音するだけでAIが気持ちを分析するスマホアプリです。毎日の記録やグラフで、愛猫との暮らしをもっと安心に。"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="ネコトーク トップへ">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 52" role="img">
+            <path d="M9 22 13 5l13 11a35 35 0 0 1 12 0L51 5l4 17c5 4 8 9 8 15 0 10-14 15-31 15S1 47 1 37c0-6 3-11 8-15Z" />
+            <circle cx="22" cy="34" r="3" />
+            <circle cx="42" cy="34" r="3" />
+            <path d="M30 39h4m-2 0v3" />
+          </svg>
+        </span>
+        <span>
+          <strong>ネコトーク</strong>
+          <small>NEKOTALK</small>
+        </span>
+      </a>
+      <nav class="header-nav" aria-label="メインナビゲーション">
+        <a href="#features">特徴</a>
+        <a href="#howto">使い方</a>
+        <a href="#scenes">活用シーン</a>
+        <a href="#reviews">ユーザーの声</a>
+        <a href="#faq">よくある質問</a>
+      </nav>
+      <a class="header-cta" href="#download">
+        <span class="paw mini-paw" aria-hidden="true"></span>
+        今すぐ始める
+      </a>
+      <button class="menu-button" type="button" aria-label="メニューを開く" aria-expanded="false" data-menu-button>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero section-soft">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="paw mini-paw" aria-hidden="true"></span>AIで鳴き声をやさしく分析</p>
+          <h1>ネコの気持ち、<span>聞いて</span>みませんか？</h1>
+          <p class="lead">鳴き声を録音するだけで、AIがネコの気持ちを分析します。</p>
+
+          <div class="hero-flow" aria-label="ネコトークの基本ステップ">
+            <article>
+              <strong><span>1</span>録音する</strong>
+              <svg class="icon mic" viewBox="0 0 48 48" aria-hidden="true">
+                <path d="M24 6a7 7 0 0 0-7 7v12a7 7 0 0 0 14 0V13a7 7 0 0 0-7-7Z" />
+                <path d="M12 23v2a12 12 0 0 0 24 0v-2M24 37v6M17 43h14" />
+              </svg>
+              <p>ネコの鳴き声を録音します</p>
+            </article>
+            <article>
+              <strong><span>2</span>分析する</strong>
+              <svg class="icon graph" viewBox="0 0 48 48" aria-hidden="true">
+                <path d="M8 38h32M13 34V22M24 34V12M35 34V18" />
+                <circle cx="13" cy="22" r="3" />
+                <circle cx="24" cy="12" r="3" />
+                <circle cx="35" cy="18" r="3" />
+              </svg>
+              <p>AIが気持ちを推定します</p>
+            </article>
+            <article>
+              <strong><span>3</span>表示する</strong>
+              <svg class="icon heart" viewBox="0 0 48 48" aria-hidden="true">
+                <path d="M24 39S9 29 9 17a8 8 0 0 1 14-5 8 8 0 0 1 14 5c0 12-13 20-13 22Z" />
+              </svg>
+              <p>気持ちをわかりやすく表示</p>
+            </article>
+          </div>
+
+          <div class="feature-strip">
+            <div><span class="circle-icon sound-bars"></span><strong>高精度AI分析</strong><small>蓄積データで学習</small></div>
+            <div><span class="circle-icon bar-icon"></span><strong>記録とグラフ</strong><small>変化を見える化</small></div>
+            <div><span class="circle-icon group-icon"></span><strong>複数猫に対応</strong><small>個別に管理</small></div>
+            <div><span class="circle-icon lock-icon"></span><strong>プライバシー保護</strong><small>録音データは安全に保存</small></div>
+          </div>
+
+          <div class="download-row">
+            <a class="primary-button" href="#download"><span class="paw mini-paw" aria-hidden="true"></span>今すぐアプリをダウンロード</a>
+            <a class="store-badge" href="#download" aria-label="App Storeからダウンロード"><small>Download on the</small><strong>App Store</strong></a>
+            <a class="store-badge" href="#download" aria-label="Google Playで手に入れよう"><small>GET IT ON</small><strong>Google Play</strong></a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="ネコトークのアプリイメージ">
+          <img class="hero-cat" src="images/hero/hero-cat.webp" alt="ベッドの上で鳴いているキジ白猫" />
+          <img class="hero-phone" src="images/hero/phone-app-main.webp" alt="ネコトークアプリの分析結果画面" />
+          <div class="speech-bubble">ごはん<br />ほしいニャ〜</div>
+          <div class="trust-badge"><span class="paw" aria-hidden="true"></span>獣医監修<br />の安心設計</div>
+          <div class="vet-message">
+            <span class="vet-avatar" aria-hidden="true"></span>
+            <p><strong>獣医師からのメッセージ</strong>ネコの気持ちを理解することは、健康のサインに気づく第一歩です。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="features">
+        <div class="section-heading">
+          <h2><span class="paw mini-paw" aria-hidden="true"></span>ネコトークでできること<span class="paw mini-paw" aria-hidden="true"></span></h2>
+          <p>AIがネコの鳴き声を分析して、気持ちをわかりやすく可視化します。</p>
+        </div>
+        <div class="feature-cards">
+          <article class="phone-card tone-pink">
+            <h3><svg class="icon mic" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6a7 7 0 0 0-7 7v12a7 7 0 0 0 14 0V13a7 7 0 0 0-7-7Z" /><path d="M12 23v2a12 12 0 0 0 24 0v-2M24 37v6M17 43h14" /></svg>鳴き声を録音</h3>
+            <p>いつでもどこでも、ワンタップでネコの鳴き声を録音できます。</p>
+            <div class="phone-surface">
+              <span>録音中...</span>
+              <div class="wave" aria-hidden="true"></div>
+              <button type="button" aria-label="録音停止"></button>
+            </div>
+          </article>
+          <article class="phone-card tone-blue">
+            <h3><span class="ai-mark">AI</span>AIが分析</h3>
+            <p>独自AIが鳴き声の周波数やリズムから気持ちや要求を推定します。</p>
+            <div class="phone-surface">
+              <span>分析中...</span>
+              <svg class="icon brain" viewBox="0 0 48 48" aria-hidden="true">
+                <path d="M19 9c-6 0-9 4-9 9 0 2 1 4 2 5-2 2-3 4-3 7 0 5 4 9 9 9h2V9h-1ZM29 9c6 0 9 4 9 9 0 2-1 4-2 5 2 2 3 4 3 7 0 5-4 9-9 9h-2V9h1ZM20 18h-5M28 18h5M20 28h-6M28 28h6" />
+              </svg>
+              <div class="progress"><span style="width: 78%"></span></div>
+            </div>
+          </article>
+          <article class="phone-card tone-green">
+            <h3><svg class="icon heart" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 39S9 29 9 17a8 8 0 0 1 14-5 8 8 0 0 1 14 5c0 12-13 20-13 22Z" /></svg>気持ちを表示</h3>
+            <p>ネコの気持ちや要求をわかりやすく表示。毎日の記録も自動で残ります。</p>
+            <img class="mini-phone-image" src="images/hero/phone-app-main.webp" alt="ネコトークの気持ち表示画面" />
+          </article>
+        </div>
+      </section>
+
+      <section class="section section-tint" id="howto">
+        <div class="section-heading">
+          <h2><span class="paw mini-paw" aria-hidden="true"></span>使い方はカンタン3ステップ<span class="paw mini-paw" aria-hidden="true"></span></h2>
+        </div>
+        <div class="steps">
+          <article>
+            <span class="step-number">1</span>
+            <h3>録音する</h3>
+            <p>アプリを開いて、ネコの鳴き声を録音します。</p>
+            <svg class="icon mic large-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6a7 7 0 0 0-7 7v12a7 7 0 0 0 14 0V13a7 7 0 0 0-7-7Z" /><path d="M12 23v2a12 12 0 0 0 24 0v-2M24 37v6M17 43h14" /></svg>
+          </article>
+          <article>
+            <span class="step-number blue">2</span>
+            <h3>分析を待つ</h3>
+            <p>AIが鳴き声を解析します。数秒で結果が表示されます。</p>
+            <svg class="icon brain large-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M19 9c-6 0-9 4-9 9 0 2 1 4 2 5-2 2-3 4-3 7 0 5 4 9 9 9h2V9h-1ZM29 9c6 0 9 4 9 9 0 2-1 4-2 5 2 2 3 4 3 7 0 5-4 9-9 9h-2V9h1ZM20 18h-5M28 18h5M20 28h-6M28 28h6" /></svg>
+          </article>
+          <article>
+            <span class="step-number green">3</span>
+            <h3>気持ちを確認</h3>
+            <p>ネコの気持ちをチェック。記録は自動で保存されます。</p>
+            <svg class="icon heart large-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 39S9 29 9 17a8 8 0 0 1 14-5 8 8 0 0 1 14 5c0 12-13 20-13 22Z" /></svg>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="scenes">
+        <div class="section-heading">
+          <h2><span class="paw mini-paw" aria-hidden="true"></span>こんなシーンで役立ちます<span class="paw mini-paw" aria-hidden="true"></span></h2>
+        </div>
+        <div class="scene-grid">
+          <article class="scene-card"><span>ごはんがほしい</span><img src="images/hero/hero-cat.webp" alt="ごはんを待つ猫のイメージ" /><h3>ごはんの時間を教えてくれる！</h3><p>「おなかすいた〜」を見逃しません。</p></article>
+          <article class="scene-card"><span>遊びたい</span><img class="pos-play" src="images/hero/hero-cat.webp" alt="遊びたい気持ちの猫のイメージ" /><h3>遊びたいアピールがわかる！</h3><p>タイミングを逃さず遊べます。</p></article>
+          <article class="scene-card"><span>かまってほしい</span><img class="pos-care" src="images/hero/hero-cat.webp" alt="かまってほしい猫のイメージ" /><h3>甘えたい気持ちがわかる！</h3><p>コミュニケーションが深まります。</p></article>
+          <article class="scene-card"><span>眠い・休みたい</span><img class="pos-sleep" src="images/hero/hero-cat.webp" alt="休みたい猫のイメージ" /><h3>そっとしておいてあげられる！</h3><p>ネコのペースに合わせた生活を。</p></article>
+        </div>
+      </section>
+
+      <section class="section section-soft" id="reasons">
+        <div class="section-heading">
+          <h2><span class="paw mini-paw" aria-hidden="true"></span>安心してご利用いただける理由<span class="paw mini-paw" aria-hidden="true"></span></h2>
+        </div>
+        <div class="reason-grid">
+          <article><span class="vet-avatar"></span><h3>獣医師監修</h3><p>獣医師の知見をもとに、アルゴリズムを設計。ネコの健康をサポートします。</p></article>
+          <article><svg class="icon lock" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 21v-5a10 10 0 0 1 20 0v5M11 21h26v19H11Z" /><path d="M24 29v5" /></svg><h3>プライバシー保護</h3><p>録音データは端末内に保存。外部サーバーに送信されることはありません。</p></article>
+          <article><span class="circle-icon group-icon green-icon"></span><h3>複数猫に対応</h3><p>複数のネコを登録して、それぞれの記録を個別に管理できます。</p></article>
+          <article><svg class="icon graph green-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 38h32M13 34V22M24 34V12M35 34V18" /><circle cx="13" cy="22" r="3" /><circle cx="24" cy="12" r="3" /><circle cx="35" cy="18" r="3" /></svg><h3>記録とグラフ</h3><p>気持ちの変化をグラフで確認。日々の健康管理にも役立ちます。</p></article>
+        </div>
+      </section>
+
+      <section class="section" id="reviews">
+        <div class="section-heading">
+          <h2><span class="paw mini-paw" aria-hidden="true"></span>ユーザーの声<span class="paw mini-paw" aria-hidden="true"></span></h2>
+        </div>
+        <div class="review-grid">
+          <article><img src="images/hero/hero-cat.webp" alt="ユーザーの猫 スコティッシュフォールド" /><h3>ごはんの要求がわかるように！</h3><div class="stars" aria-label="5つ星">★★★★★</div><p>いつも鳴かれても原因がわからなかったけど、ネコトークを使ってからは「ごはんがほしい」がわかるようになりました！</p><small>30代 女性 / スコティッシュフォールド</small></article>
+          <article><img class="pos-play" src="images/hero/hero-cat.webp" alt="ユーザーの猫 ラグドール" /><h3>多頭飼いでも管理しやすい</h3><div class="stars" aria-label="5つ星">★★★★★</div><p>3匹の気持ちを簡単に把握できるのが便利。それぞれの個性が見えてきて、もっと仲良くなれた気がします。</p><small>40代 男性 / ラグドール</small></article>
+          <article><img class="pos-care" src="images/hero/hero-cat.webp" alt="ユーザーの猫 マンチカン" /><h3>獣医さん監修で安心</h3><div class="stars" aria-label="5つ星">★★★★★</div><p>専門家監修ということで安心して使えます。猫の体調管理にも役立っていて、手放せないアプリです。</p><small>20代 女性 / マンチカン</small></article>
+        </div>
+      </section>
+
+      <section class="final-cta" id="download">
+        <div class="cta-copy">
+          <h2>ネコの気持ちがわかると、毎日がもっとハッピーに。</h2>
+          <p>今すぐネコトークをダウンロード！</p>
+          <div class="download-row center">
+            <a class="store-badge" href="#" aria-label="App Storeからダウンロード"><small>Download on the</small><strong>App Store</strong></a>
+            <a class="store-badge" href="#" aria-label="Google Playで手に入れよう"><small>GET IT ON</small><strong>Google Play</strong></a>
+          </div>
+        </div>
+        <img src="images/hero/phone-app-main.webp" alt="ネコトークアプリのスマホ画面" />
+        <div class="cta-cat" aria-hidden="true"></div>
+        <div class="speech-bubble cta-speech">ニャ〜</div>
+      </section>
+
+      <section class="section faq" id="faq">
+        <div class="section-heading">
+          <h2>よくある質問</h2>
+        </div>
+        <details>
+          <summary>録音データは外部に送信されますか？</summary>
+          <p>録音データは端末内に保存される設計を想定しています。共有設定はいつでも変更できます。</p>
+        </details>
+        <details>
+          <summary>複数の猫を登録できますか？</summary>
+          <p>はい。猫ごとにプロフィールを作成し、鳴き声や気持ちの記録を分けて管理できます。</p>
+        </details>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand" href="#top" aria-label="ネコトーク トップへ">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 52"><path d="M9 22 13 5l13 11a35 35 0 0 1 12 0L51 5l4 17c5 4 8 9 8 15 0 10-14 15-31 15S1 47 1 37c0-6 3-11 8-15Z" /><circle cx="22" cy="34" r="3" /><circle cx="42" cy="34" r="3" /></svg>
+        </span>
+        <span><strong>ネコトーク</strong><small>NEKOTALK</small></span>
+      </a>
+      <nav aria-label="フッターナビゲーション">
+        <a href="#">特定商取引法に基づく表記</a>
+        <a href="#">プライバシーポリシー</a>
+        <a href="#">利用規約</a>
+        <a href="#">お問い合わせ</a>
+      </nav>
+      <p>© 2025 NEKOTALK All Rights Reserved.</p>
+    </footer>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>
